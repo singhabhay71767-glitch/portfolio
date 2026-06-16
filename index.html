@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Personal portfolio showcasing projects, experience, and contact information.">
+  <meta name="author" content="abhay singh">
+  <title>abhay singh — Portfolio</title>
+  <meta name="theme-color" content="#ffffff">
+  <!-- Open Graph -->
+  <meta property="og:title" content="abhay singh — Portfolio">
+  <meta property="og:description" content="Accessible web developer portfolio showcasing projects and contact details.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="abhay singh — Portfolio">
+  <meta name="twitter:description" content="Accessible web developer portfolio showcasing projects and contact details.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://example.com/">
+  <meta name="robots" content="index,follow">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "abhay singh",
+    "url": "https://example.com/",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header role="banner">
+    <div class="container">
+      <h1>abhay singh</h1>
+      <p class="tagline">Web developer — Accessible, semantic, performant</p>
+      <nav role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="container">
+        <img class="hero-graphic" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='160' viewBox='0 0 800 160'><rect width='800' height='160' fill='%23f3f4f6'/><text x='24' y='100' font-size='64' fill='%23333' font-family='Arial, Helvetica, sans-serif'>abhay singh</text></svg>" alt="Illustration representing abhay singh" />
+      </div>
+    </section>
+    <section aria-labelledby="intro">
+      <h2 id="intro">Welcome</h2>
+      <p>Brief introduction paragraph about you and what you do.</p>
+    </section>
+
+    <section aria-labelledby="featured">
+      <h2 id="featured">Featured Projects</h2>
+      <ul class="projects" aria-label="Featured projects">
+        <li>
+          <article aria-labelledby="proj1">
+            <h3 id="proj1">Project One</h3>
+            <p>Short description.</p>
+            <a href="#">View details for Project One</a>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> abhay singh. All rights reserved.</p>
+      <ul class="social" aria-label="Social links">
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
